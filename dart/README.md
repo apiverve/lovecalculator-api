@@ -1,6 +1,6 @@
 # Love Calculator API - Dart/Flutter Client
 
-Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair.
+Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_lovecalculator.svg)](https://pub.dev/packages/apiverve_lovecalculator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_lovecalculator: ^1.2.6
+  apiverve_lovecalculator: ^1.2.7
 ```
 
 Then run:
