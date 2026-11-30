@@ -1,7 +1,7 @@
 Love Calculator API
 ============
 
-Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair.
+Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair. For entertainment purposes only.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.LoveCalculator.svg)](https://www.nuget.org/packages/APIVerve.API.LoveCalculator)
