@@ -1,6 +1,6 @@
 # Love Calculator API - PHP Package
 
-Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair.
+Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair. For entertainment purposes only.
 
 ## Installation
 
