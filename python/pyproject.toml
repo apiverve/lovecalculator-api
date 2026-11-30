@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-lovecalculator"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair."
+description = "Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair. For entertainment purposes only."
 keywords = ["love calculator api", "love compatibility test", "calculate love compatibility", "name compatibility test", "relationship compatibility by name"]
 readme = "README.md"
 requires-python = ">=3.9"
