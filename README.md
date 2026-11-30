@@ -1,6 +1,6 @@
 # [Love Calculator API](https://apiverve.com/marketplace/lovecalculator?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair.
+Love Calculator calculates romantic compatibility between any two names, returning a match percentage and summary text. Paid plans add detailed compatibility advice for the pair. For entertainment purposes only.
 
 The Love Calculator API provides a simple, reliable way to integrate love calculator functionality into your applications. Built for developers who need production-ready love calculator capabilities without the complexity of building from scratch.
 
